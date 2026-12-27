@@ -33,7 +33,6 @@ paneRegistry.register = function (p, requireQueryButton) {
   if (!(p.name in paneRegistry)) {
     // don't overwrite methods
     paneRegistry[p.name] = p
-    // console.log('    Indexing '+ p.name +' pane ...')
   }
   if (p.icon) {
     paneRegistry.paneForIcon[p.icon] = p
